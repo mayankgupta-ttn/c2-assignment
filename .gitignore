@@ -53,6 +53,7 @@ dmypy.json
 
 # Database
 *.db
+
 *.sqlite3
 
 # Alembic (if used for migrations) — keep versions, ignore local overrides
