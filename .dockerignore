@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+data/
+.env
+.DS_Store
+eval/
+tests/
+docs/
+test_questions_all.md

@@ -1,0 +1,49 @@
+services:
+  ingest:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - chroma_data:/app/data
+      - hf_cache:/root/.cache/huggingface
+    command: >
+      sh -c '
+      if [ ! -f /app/data/chroma/chroma.sqlite3 ]; then
+        echo "First start: running document ingestion..." &&
+        python -m app.ingest;
+      else
+        echo "Chroma index already exists, skipping ingestion.";
+      fi
+      '
+
+  api:
+    build: .
+    env_file:
+      - .env
+    depends_on:
+      ingest:
+        condition: service_completed_successfully
+    ports:
+      - "8000:8000"
+    volumes:
+      - chroma_data:/app/data
+      - hf_cache:/root/.cache/huggingface
+    command: uvicorn app.api:app --host 0.0.0.0 --port 8000
+
+  mcp:
+    build: .
+    env_file:
+      - .env
+    depends_on:
+      ingest:
+        condition: service_completed_successfully
+    ports:
+      - "8001:8001"
+    volumes:
+      - chroma_data:/app/data
+      - hf_cache:/root/.cache/huggingface
+    command: python -m app.mcp_server --transport streamable-http --host 0.0.0.0 --port 8001
+
+volumes:
+  chroma_data:
+  hf_cache:

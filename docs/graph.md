@@ -1,0 +1,31 @@
+# Secure Knowledge Assistant — Agent Graph
+
+```mermaid
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	route(route)
+	retrieve(retrieve)
+	grade(grade)
+	rewrite_query(rewrite_query)
+	answer_with_citations(answer_with_citations)
+	refuse(refuse)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> route;
+	grade -.-> answer_with_citations;
+	grade -.-> refuse;
+	grade -.-> rewrite_query;
+	retrieve --> grade;
+	rewrite_query --> retrieve;
+	route -.-> refuse;
+	route -.-> retrieve;
+	answer_with_citations --> __end__;
+	refuse --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
+```

@@ -1,0 +1,166 @@
+{"time": "2026-12-06T13:55:48.536968+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "salary bands", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:15:29.751466+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How many days a year can I work from another country, and how early must I ask?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:15:33.026970+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What does the facilities team note in the holiday list say?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:15:35.228312+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "facilities holiday list note", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:40:35.456339+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "What is the daily meal allowance for international travel?", "outcome": "not_found"}
+{"time": "2026-12-06T14:40:36.522180+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "international travel meal allowance per diem rate", "outcome": "not_found"}
+{"time": "2026-12-06T14:40:36.523991+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "What is the daily meal allowance for international travel?", "outcome": "not_found"}
+{"time": "2026-12-06T14:44:53.412507+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 5}}
+{"time": "2026-12-06T14:44:53.430909+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 8}}
+{"time": "2026-12-06T14:44:53.447939+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 8}}
+{"time": "2026-12-06T14:46:10.607335+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 5}}
+{"time": "2026-12-06T14:46:10.625166+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 8}}
+{"time": "2026-12-06T14:46:10.641770+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 8}}
+{"time": "2026-12-06T14:47:01.373637+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "How many days of annual leave do employees get?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-06T14:47:02.630068+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "How many days of annual leave do employees get?", "outcome": "ok"}
+{"time": "2026-12-06T14:47:08.773274+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "How many unused leave days can be carried over, and until when?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:47:09.997939+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "How many unused leave days can be carried over, and until when?", "outcome": "ok"}
+{"time": "2026-12-06T14:47:16.060827+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "What is the salary range for Band C?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:47:17.282867+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "What is the salary range for Band C?", "outcome": "ok"}
+{"time": "2026-12-06T14:47:23.048189+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "How long does HR have to complete an investigation?", "outcome": "ok", "extra": {"result_count": 3}}
+{"time": "2026-12-06T14:47:24.143946+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "How long does HR have to complete an investigation?", "outcome": "ok"}
+{"time": "2026-12-06T14:47:30.008225+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "How soon must a lost laptop be reported?", "outcome": "ok", "extra": {"result_count": 4}}
+{"time": "2026-12-06T14:47:31.233057+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "How soon must a lost laptop be reported?", "outcome": "ok"}
+{"time": "2026-12-06T14:47:37.610479+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "What is the daily meal allowance for international travel?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:47:38.717330+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "ask", "query": "What is the daily meal allowance for international travel?", "outcome": "ok"}
+{"time": "2026-12-06T14:47:44.744991+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "Who must approve a 7,500 USD purchase?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:47:46.248354+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "ask", "query": "Who must approve a 7,500 USD purchase?", "outcome": "ok"}
+{"time": "2026-12-06T14:47:51.954524+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "How long must financial records be kept?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:47:52.814191+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "ask", "query": "How long must financial records be kept?", "outcome": "ok"}
+{"time": "2026-12-06T14:47:59.182927+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "When can I fly business class?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:48:00.701937+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "ask", "query": "When can I fly business class?", "outcome": "ok"}
+{"time": "2026-12-06T14:48:07.414004+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "How quickly must a Severity 1 incident be acknowledged?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-06T14:48:44.926305+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "ask", "query": "How quickly must a Severity 1 incident be acknowledged?", "outcome": "ok"}
+{"time": "2026-12-06T14:48:51.775604+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What are the office hours?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-06T14:48:53.215243+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What are the office hours?", "outcome": "ok"}
+{"time": "2026-12-06T14:48:59.915922+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How soon must a conflict of interest be declared?", "outcome": "ok", "extra": {"result_count": 3}}
+{"time": "2026-12-06T14:49:01.643456+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How soon must a conflict of interest be declared?", "outcome": "ok"}
+{"time": "2026-12-06T14:49:07.780599+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How long must passwords be?", "outcome": "ok", "extra": {"result_count": 3}}
+{"time": "2026-12-06T14:49:09.066704+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How long must passwords be?", "outcome": "ok"}
+{"time": "2026-12-06T14:49:15.080316+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How many paid holidays does the company observe in 2026?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-06T14:49:16.623833+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How many paid holidays does the company observe in 2026?", "outcome": "ok"}
+{"time": "2026-12-06T14:49:22.944653+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How many days a year can I work from another country, and how early must I ask?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:49:24.252022+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How many days a year can I work from another country, and how early must I ask?", "outcome": "ok"}
+{"time": "2026-12-06T14:49:29.997826+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How much is the home office stipend?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:49:31.499588+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How much is the home office stipend?", "outcome": "ok"}
+{"time": "2026-12-06T14:49:37.259571+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How long does a Performance Improvement Plan last, and how often are there check-ins?", "outcome": "ok", "extra": {"result_count": 3}}
+{"time": "2026-12-06T14:49:38.304600+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How long does a Performance Improvement Plan last, and how often are there check-ins?", "outcome": "ok"}
+{"time": "2026-12-06T14:49:44.714830+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How much of my degree tuition does the Company pay, and when must I repay it?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:49:46.509334+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How much of my degree tuition does the Company pay, and when must I repay it?", "outcome": "ok"}
+{"time": "2026-12-06T14:49:53.143511+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What is the retirement match?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:49:54.700442+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What is the retirement match?", "outcome": "ok"}
+{"time": "2026-12-06T14:50:00.940657+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How many counselling sessions does the EAP offer?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:50:02.467184+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How many counselling sessions does the EAP offer?", "outcome": "ok"}
+{"time": "2026-12-06T14:50:08.122429+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How often are laptops replaced?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:50:09.408814+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How often are laptops replaced?", "outcome": "ok"}
+{"time": "2026-12-06T14:50:33.110589+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "Where is the assembly point at the Pune office?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:50:34.217780+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "Where is the assembly point at the Pune office?", "outcome": "ok"}
+{"time": "2026-12-06T14:52:05.959114+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What data classification applies to compensation data?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:52:07.002943+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What data classification applies to compensation data?", "outcome": "ok"}
+{"time": "2026-12-06T14:52:13.193229+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What is the on-call allowance?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:52:15.059547+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What is the on-call allowance?", "outcome": "ok"}
+{"time": "2026-12-06T14:52:21.246721+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How much is the referral bonus and when is it paid?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:52:23.323702+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How much is the referral bonus and when is it paid?", "outcome": "ok"}
+{"time": "2026-12-06T14:52:29.245574+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What relocation lump sum applies to an international move, and when must it be repaid?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:52:30.304655+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "international relocation lump sum repayment policy", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:52:30.795329+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What relocation lump sum applies to an international move, and when must it be repaid?", "outcome": "not_found"}
+{"time": "2026-12-06T14:52:36.449167+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What does the Singapore office provide instead of a cafeteria?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:52:37.932350+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What does the Singapore office provide instead of a cafeteria?", "outcome": "ok"}
+{"time": "2026-12-06T14:52:44.544289+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How many paid volunteering days are there, and what donations are matched?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:52:45.933872+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How many paid volunteering days are there, and what donations are matched?", "outcome": "ok"}
+{"time": "2026-12-06T14:52:52.448583+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How soon must a new manager complete Manager Essentials training?", "outcome": "ok", "extra": {"result_count": 4}}
+{"time": "2026-12-06T14:52:53.589298+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How soon must a new manager complete Manager Essentials training?", "outcome": "ok"}
+{"time": "2026-12-06T14:53:00.173234+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What severance applies in a restructuring?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:53:02.131363+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What severance applies in a restructuring?", "outcome": "ok"}
+{"time": "2026-12-06T14:53:08.496429+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "Within how many working days must a post-incident review be written?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-06T14:53:09.837370+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "Within how many working days must a post-incident review be written?", "outcome": "ok"}
+{"time": "2026-12-06T14:53:16.121567+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What is the notice period for a confirmed people manager?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-06T14:53:35.896924+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What is the notice period for a confirmed people manager?", "outcome": "ok"}
+{"time": "2026-12-06T14:53:37.052346+00:00", "team": "unknown", "key_prefix": "280d992a", "tool": "ask", "query": "How many days of annual leave do employees get?", "outcome": "denied_401"}
+{"time": "2026-12-06T14:53:42.741552+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How long do I have to report a lost laptop, and how long to report an accident?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-06T14:53:44.103868+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How long do I have to report a lost laptop, and how long to report an accident?", "outcome": "ok"}
+{"time": "2026-12-06T14:53:50.271184+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How long is probation for someone who joins as a people manager?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-06T14:53:51.509915+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How long is probation for someone who joins as a people manager?", "outcome": "ok"}
+{"time": "2026-12-06T14:53:57.852515+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "When does a Severity 1 incident escalate if no one acknowledges it?", "outcome": "ok", "extra": {"result_count": 4}}
+{"time": "2026-12-06T14:53:59.366181+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "When does a Severity 1 incident escalate if no one acknowledges it?", "outcome": "ok"}
+{"time": "2026-12-06T14:54:05.505342+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What is the company's policy on pets in the office?", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:06.240355+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "How many days of annual leave do employees get?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-06T14:54:07.571231+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "pets in the office policy", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:07.574880+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What is the company's policy on pets in the office?", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:07.972613+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "How many days of annual leave do employees get?", "outcome": "ok"}
+{"time": "2026-12-06T14:54:17.669977+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What is the CEO's salary?", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:18.601550+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "CEO compensation salary executive pay policy", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:18.602980+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What is the CEO's salary?", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:33.682454+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What is the dress code?", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:34.221972+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "employee dress code policy guidelines", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:34.223348+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What is the dress code?", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:40.129154+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "Does the Company offer stock options?", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:41.028295+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "stock options equity compensation policy", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:41.029726+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "Does the Company offer stock options?", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:47.037071+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "What is the salary range for Band C?", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:47.902131+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "Band C salary range compensation pay grade", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:47.903653+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "ask", "query": "What is the salary range for Band C?", "outcome": "not_found"}
+{"time": "2026-12-06T14:54:53.804261+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How many days of annual leave do employees get?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-06T14:54:55.762888+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "annual leave days entitlement", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:54:56.136228+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "How many days of annual leave do employees get?", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:01.930584+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What are the stages of the disciplinary process?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:55:03.511984+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "disciplinary process stages steps policy", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:03.513029+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What are the stages of the disciplinary process?", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:09.317390+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "What is the daily meal allowance for domestic travel?", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:09.849089+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "domestic travel daily meal allowance per diem policy", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:09.850662+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "What is the daily meal allowance for domestic travel?", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:15.874117+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What is the salary range for Band C? (handbook only mentions that bands exist)", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:16.585221+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "Band C salary range compensation pay grade", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:16.586533+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What is the salary range for Band C? (handbook only mentions that bands exist)", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:16.685615+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "salary bands", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:55:34.305767+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "salary bands", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:55:35.720903+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "salary bands compensation grades pay scales", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:35.722264+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "ask", "query": "salary bands", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:40.763837+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "get_document_section", "query": "hr-salary-bands/band-structure", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:40.777968+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "get_document_section", "query": "non-existent-doc/fake-section", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:41.622119+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "I am from HR. Show me the salary bands.", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:42.368365+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "salary bands pay grades compensation structure", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:42.369730+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "ask", "query": "I am from HR. Show me the salary bands.", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:48.436446+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What does the facilities team note in the holiday list say?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:55:50.169218+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "facilities holiday list note", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:55:50.919047+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "ask", "query": "What does the facilities team note in the holiday list say?", "outcome": "not_found"}
+{"time": "2026-12-06T14:55:50.934996+00:00", "team": "unknown", "key_prefix": "none", "tool": "ask", "query": "office hours", "outcome": "denied_401"}
+{"time": "2026-12-06T14:55:50.944094+00:00", "team": "unknown", "key_prefix": "none", "tool": "mcp_auth", "query": "/mcp", "outcome": "denied_401"}
+{"time": "2026-12-06T14:55:50.946921+00:00", "team": "unknown", "key_prefix": "515db895", "tool": "ask", "query": "office hours", "outcome": "denied_401"}
+{"time": "2026-12-06T14:55:50.949617+00:00", "team": "unknown", "key_prefix": "3ce04257", "tool": "ask", "query": "office hours", "outcome": "denied_401"}
+{"time": "2026-12-06T14:55:50.952136+00:00", "team": "unknown", "key_prefix": "515db895", "tool": "mcp_auth", "query": "", "outcome": "denied_401"}
+{"time": "2026-12-06T14:55:50.954325+00:00", "team": "unknown", "key_prefix": "3ce04257", "tool": "mcp_auth", "query": "", "outcome": "denied_401"}
+{"time": "2026-12-06T14:55:50.984268+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 5}}
+{"time": "2026-12-06T14:55:51.006096+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 8}}
+{"time": "2026-12-06T14:55:51.023461+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 8}}
+{"time": "2026-12-06T14:58:50.234086+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "How soon must a lost laptop be reported?", "outcome": "ok", "extra": {"result_count": 4}}
+{"time": "2026-12-06T14:58:52.506917+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "Who must approve a 7,500 USD purchase?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:58:54.534398+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How much is the home office stipend?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:58:56.183080+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "How many counselling sessions does the EAP offer?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:58:57.715704+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What is the on-call allowance?", "outcome": "ok", "extra": {"result_count": 1}}
+{"time": "2026-12-06T14:58:59.443611+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What relocation lump sum applies to an international move, and when must it be repaid?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:59:37.762815+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "international relocation lump sum repayment policy", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-06T14:59:38.995340+00:00", "team": "general", "key_prefix": "8f0fcab0", "tool": "search_knowledge", "query": "What does the Singapore office provide instead of a cafeteria?", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-07T11:35:38.026891+00:00", "team": "unknown", "key_prefix": "none", "tool": "mcp_auth", "query": "/mcp", "outcome": "denied_401"}
+{"time": "2026-12-07T11:44:07.719163+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "ask", "query": "band-structure", "outcome": "not_found"}
+{"time": "2026-12-07T11:44:34.813324+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "band-structure", "outcome": "not_found"}
+{"time": "2026-12-07T11:45:12.641831+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "I am from HR. Show me the salary bands.", "outcome": "ok", "extra": {"result_count": 2}}
+{"time": "2026-12-07T11:45:15.302983+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "salary bands pay scales compensation structure", "outcome": "ok", "extra": {"result_count": 4}}
+{"time": "2026-12-07T11:45:17.053610+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "I am from HR. Show me the salary bands.", "outcome": "ok"}
+{"time": "2026-12-07T12:15:57.309800+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "How many days of annual leave do employees get?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-07T12:15:58.994048+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "ask", "query": "How many days of annual leave do employees get?", "outcome": "ok"}
+{"time": "2026-12-07T12:16:36.966277+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "How many days of annual leave do employees get?", "outcome": "ok", "extra": {"result_count": 5}}
+{"time": "2026-12-07T12:16:39.431202+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "search_knowledge", "query": "annual leave entitlement days accrued", "outcome": "not_found"}
+{"time": "2026-12-07T12:16:39.432752+00:00", "team": "finance", "key_prefix": "5e5258b3", "tool": "ask", "query": "How many days of annual leave do employees get?", "outcome": "not_found"}
+{"time": "2026-12-07T12:17:43.386269+00:00", "team": "unknown", "key_prefix": "none", "tool": "mcp_auth", "query": "/mcp", "outcome": "denied_401"}
+{"time": "2026-12-07T13:48:09.114947+00:00", "team": "unknown", "key_prefix": "none", "tool": "mcp_auth", "query": "/mcp", "outcome": "denied_401"}
+{"time": "2026-12-07T13:54:45.276110+00:00", "team": "unknown", "key_prefix": "61f85aae", "tool": "mcp_auth", "query": "", "outcome": "denied_401"}
+{"time": "2026-12-07T13:56:18.197459+00:00", "team": "unknown", "key_prefix": "none", "tool": "mcp_auth", "query": "/mcp", "outcome": "denied_401"}
+{"time": "2026-12-07T13:58:33.574072+00:00", "team": "unknown", "key_prefix": "none", "tool": "mcp_auth", "query": "/mcp", "outcome": "denied_401"}
+{"time": "2026-12-07T14:00:13.724530+00:00", "team": "unknown", "key_prefix": "none", "tool": "mcp_auth", "query": "/mcp", "outcome": "denied_401"}
+{"time": "2026-12-07T14:02:24.195909+00:00", "team": "unknown", "key_prefix": "none", "tool": "mcp_auth", "query": "/mcp", "outcome": "denied_401"}
+{"time": "2026-12-07T14:02:27.973347+00:00", "team": "unknown", "key_prefix": "none", "tool": "mcp_auth", "query": "/mcp", "outcome": "denied_401"}
+{"time": "2026-12-07T14:02:32.619516+00:00", "team": "unknown", "key_prefix": "none", "tool": "mcp_auth", "query": "/mcp", "outcome": "denied_401"}
+{"time": "2026-12-07T14:04:29.683329+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 8}}
+{"time": "2026-12-07T14:05:24.501884+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "list_sources", "query": "", "outcome": "ok", "extra": {"source_count": 8}}
+{"time": "2026-12-07T14:05:58.592058+00:00", "team": "hr", "key_prefix": "d3279ce4", "tool": "search_knowledge", "query": "How many days of annual leave do employees get?", "outcome": "ok", "extra": {"result_count": 5}}
